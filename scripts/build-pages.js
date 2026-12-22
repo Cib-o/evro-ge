@@ -153,6 +153,9 @@ function convBlock(from) {
 // გრაფიკის პერიოდები — ლოგიკა public/chart.js-შია
 const CHART_RANGES = `        <div class="chart-rng" role="group"><button type="button" data-r="30" aria-pressed="false">1 თვე</button><button type="button" data-r="90" aria-pressed="false">3 თვე</button><button type="button" data-r="365" aria-pressed="true">1 წელი</button><button type="button" data-r="1825" aria-pressed="false">5 წელი</button><button type="button" data-r="all" aria-pressed="false">ყველა</button></div>`;
 const FB_LINK = '<a class="fb" href="https://www.facebook.com/ioaneabasha/" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.07C24 5.41 18.63 0 12 0S0 5.41 0 12.07C0 18.1 4.39 23.1 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.69 4.53-4.69 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.95.93-1.95 1.88v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.1 24 18.1 24 12.07z"/></svg></a>';
+const MAIL_LINK = '<a class="mail" href="mailto:contact@evro.ge" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3-8-5.3zM5.2 7 12 11.5 18.8 7H5.2z"/></svg>contact@evro.ge</a>';
+// One wrapper element so the i18n template stays "…: {0}" (same hash key, no retranslation).
+const CONTACT_LINKS = `<span class="links">${FB_LINK}${MAIL_LINK}</span>`;
 
 // ── საერთო CSS / head ─────────────────────────────────────────────────────────
 // კონვერტერი/გრაფიკი/ფუტერი — იგივე ბლოკი public/index.html-შიც
@@ -190,6 +193,10 @@ const UI_CSS = `.conv{margin-top:20px;display:grid;grid-template-columns:1fr aut
 .foot .fb{display:inline-flex;align-items:center;gap:5px;color:#1877F2;font-weight:600;text-decoration:none}
 .foot .fb{vertical-align:middle}
 .foot .fb svg{width:22px;height:22px}
+.foot .links{display:inline-flex;align-items:center;gap:14px;flex-wrap:wrap;vertical-align:middle}
+.foot .mail{display:inline-flex;align-items:center;gap:5px;color:inherit;font-weight:600;text-decoration:none}
+.foot .mail:hover{text-decoration:underline}
+.foot .mail svg{width:20px;height:20px}
 .conv.js .conv-cur{display:none}
 .conv-cell{position:relative}
 .cur-btn{flex:0 0 auto;display:inline-flex;align-items:center;gap:6px;border:none;border-radius:10px;background:var(--paper);padding:9px 8px 9px 10px;font-family:"Space Grotesk",monospace;font-size:15px;font-weight:700;color:var(--ink);cursor:pointer}
@@ -428,7 +435,7 @@ ${BASE_CSS}
   <div class="wrap">
     <div>© <span id="yr">${TODAY.slice(0, 4)}</span> evro.ge — ევრო ლარის კურსი</div>
     <p class="disc">კურსები ინფორმაციული დანიშნულებისაა და ეყრდნობა საქართველოს ეროვნული ბანკის ოფიციალურ მონაცემებს. ბანკის ან გადამცვლელის რეალური კურსი შესაძლოა განსხვავდებოდეს.</p>
-    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${FB_LINK}</div>
+    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${CONTACT_LINKS}</div>
     <div>${GITHUB_LINK}</div>
   </div>
 </footer>
@@ -617,7 +624,7 @@ ${faqHtml}
   <div class="wrap">
     <div>© <span id="yr">${TODAY.slice(0, 4)}</span> evro.ge — ვალუტის კურსი</div>
     <p class="disc">კურსები ინფორმაციული დანიშნულებისაა და ეყრდნობა საქართველოს ეროვნული ბანკის ოფიციალურ მონაცემებს. ბანკის ან გადამცვლელის რეალური კურსი შესაძლოა განსხვავდებოდეს.</p>
-    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${FB_LINK}</div>
+    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${CONTACT_LINKS}</div>
     <div>${GITHUB_LINK}</div>
   </div>
 </footer>
@@ -841,7 +848,7 @@ ${faqHtml}
   <div class="wrap">
     <div>© <span id="yr">${TODAY.slice(0, 4)}</span> evro.ge — ვალუტის კურსი</div>
     <p class="disc">კურსები ინფორმაციული დანიშნულებისაა და ეყრდნობა საქართველოს ეროვნული ბანკის ოფიციალურ მონაცემებს. ბანკის ან გადამცვლელის რეალური კურსი შესაძლოა განსხვავდებოდეს.</p>
-    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${FB_LINK}</div>
+    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${CONTACT_LINKS}</div>
     <div>${GITHUB_LINK}</div>
   </div>
 </footer>
@@ -1039,7 +1046,7 @@ ${faqHtml}
   <div class="wrap">
     <div>© <span id="yr">${TODAY.slice(0, 4)}</span> evro.ge — ვალუტის კურსი</div>
     <p class="disc">კურსები ინფორმაციული დანიშნულებისაა და ეყრდნობა საქართველოს ეროვნული ბანკის ოფიციალურ მონაცემებს. ბანკის ან გადამცვლელის რეალური კურსი შესაძლოა განსხვავდებოდეს.</p>
-    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${FB_LINK}</div>
+    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${CONTACT_LINKS}</div>
     <div>${GITHUB_LINK}</div>
   </div>
 </footer>
@@ -1269,7 +1276,7 @@ ${faqHtml}
   <div class="wrap">
     <div>© <span id="yr">${TODAY.slice(0, 4)}</span> evro.ge — ვალუტის კურსი</div>
     <p class="disc">კურსები ინფორმაციული დანიშნულებისაა და ეყრდნობა საქართველოს ეროვნული ბანკის ოფიციალურ მონაცემებს. ბანკის ან გადამცვლელის რეალური კურსი შესაძლოა განსხვავდებოდეს.</p>
-    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${FB_LINK}</div>
+    <div class="contact">კონტაქტი, რეკლამა და თანამშრომლობა: ${CONTACT_LINKS}</div>
     <div>${GITHUB_LINK}</div>
   </div>
 </footer>
