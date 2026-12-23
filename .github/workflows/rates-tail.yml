@@ -34,6 +34,17 @@ jobs:
       - name: NBG-ის დღევანდელი კურსი
         run: node scripts/fetch-rates-day.mjs
 
+      # ფუტერის „საიტის აუდიტორია“. ჩავარდნა კურსის commit-ს არ აჩერებს —
+      # ფუტერში უბრალოდ გუშინდელი ციფრები დარჩება.
+      - name: GA4 — ბოლო 30 დღის აუდიტორია
+        continue-on-error: true
+        env:
+          GA4_CLIENT_ID: ${{ secrets.GA4_CLIENT_ID }}
+          GA4_CLIENT_SECRET: ${{ secrets.GA4_CLIENT_SECRET }}
+          GA4_REFRESH_TOKEN: ${{ secrets.GA4_REFRESH_TOKEN }}
+          GA4_PROPERTY_ID: ${{ secrets.GA4_PROPERTY_ID }}
+        run: node scripts/fetch-stats.mjs
+
       - name: commit (მხოლოდ თუ რამე შეიცვალა)
         run: |
           if [ -z "$(git status --porcelain public/data)" ]; then

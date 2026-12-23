@@ -1,0 +1,477 @@
+{
+  "updated": "2026-12-23",
+  "periods": {
+    "1": {
+      "users": 23,
+      "sessions": 34,
+      "views": 43,
+      "mobile": 61,
+      "countries": [
+        {
+          "code": "GE",
+          "pct": 57,
+          "names": {
+            "ka": "საქართველო",
+            "en": "Georgia",
+            "ru": "Грузия",
+            "uk": "Грузія",
+            "az": "Gürcüstan",
+            "tr": "Gürcistan",
+            "hy": "Վրաստան"
+          }
+        },
+        {
+          "code": "US",
+          "pct": 17,
+          "names": {
+            "ka": "ამერიკის შეერთებული შტატები",
+            "en": "United States",
+            "ru": "Соединенные Штаты",
+            "uk": "Сполучені Штати",
+            "az": "Amerika Birləşmiş Ştatları",
+            "tr": "Amerika Birleşik Devletleri",
+            "hy": "Միացյալ Նահանգներ"
+          }
+        },
+        {
+          "code": "RU",
+          "pct": 9,
+          "names": {
+            "ka": "რუსეთი",
+            "en": "Russia",
+            "ru": "Россия",
+            "uk": "Росія",
+            "az": "Rusiya",
+            "tr": "Rusya",
+            "hy": "Ռուսաստան"
+          }
+        }
+      ],
+      "search": {
+        "pct": 65,
+        "engines": [
+          {
+            "name": "Yandex",
+            "pct": 35
+          },
+          {
+            "name": "Google",
+            "pct": 12
+          },
+          {
+            "name": "Yahoo",
+            "pct": 9
+          }
+        ]
+      },
+      "langs": [
+        {
+          "code": "ka",
+          "pct": 63,
+          "names": {
+            "ka": "ქართული",
+            "en": "Georgian",
+            "ru": "грузинский",
+            "uk": "грузинська",
+            "az": "gürcü",
+            "tr": "Gürcüce",
+            "hy": "վրացերեն"
+          }
+        },
+        {
+          "code": "en",
+          "pct": 21,
+          "names": {
+            "ka": "ინგლისური",
+            "en": "English",
+            "ru": "английский",
+            "uk": "англійська",
+            "az": "ingilis",
+            "tr": "İngilizce",
+            "hy": "անգլերեն"
+          }
+        },
+        {
+          "code": "ru",
+          "pct": 12,
+          "names": {
+            "ka": "რუსული",
+            "en": "Russian",
+            "ru": "русский",
+            "uk": "російська",
+            "az": "rus",
+            "tr": "Rusça",
+            "hy": "ռուսերեն"
+          }
+        },
+        {
+          "code": "tr",
+          "pct": 5,
+          "names": {
+            "ka": "თურქული",
+            "en": "Turkish",
+            "ru": "турецкий",
+            "uk": "турецька",
+            "az": "türk",
+            "tr": "Türkçe",
+            "hy": "թուրքերեն"
+          }
+        }
+      ]
+    },
+    "7": {
+      "users": 150,
+      "sessions": 240,
+      "views": 291,
+      "mobile": 63,
+      "countries": [
+        {
+          "code": "GE",
+          "pct": 55,
+          "names": {
+            "ka": "საქართველო",
+            "en": "Georgia",
+            "ru": "Грузия",
+            "uk": "Грузія",
+            "az": "Gürcüstan",
+            "tr": "Gürcistan",
+            "hy": "Վրաստան"
+          }
+        },
+        {
+          "code": "US",
+          "pct": 9,
+          "names": {
+            "ka": "ამერიკის შეერთებული შტატები",
+            "en": "United States",
+            "ru": "Соединенные Штаты",
+            "uk": "Сполучені Штати",
+            "az": "Amerika Birləşmiş Ştatları",
+            "tr": "Amerika Birleşik Devletleri",
+            "hy": "Միացյալ Նահանգներ"
+          }
+        },
+        {
+          "code": "RU",
+          "pct": 9,
+          "names": {
+            "ka": "რუსეთი",
+            "en": "Russia",
+            "ru": "Россия",
+            "uk": "Росія",
+            "az": "Rusiya",
+            "tr": "Rusya",
+            "hy": "Ռուսաստան"
+          }
+        }
+      ],
+      "search": {
+        "pct": 76,
+        "engines": [
+          {
+            "name": "Yandex",
+            "pct": 38
+          },
+          {
+            "name": "Google",
+            "pct": 16
+          },
+          {
+            "name": "Yahoo",
+            "pct": 13
+          }
+        ]
+      },
+      "langs": [
+        {
+          "code": "ka",
+          "pct": 55,
+          "names": {
+            "ka": "ქართული",
+            "en": "Georgian",
+            "ru": "грузинский",
+            "uk": "грузинська",
+            "az": "gürcü",
+            "tr": "Gürcüce",
+            "hy": "վրացերեն"
+          }
+        },
+        {
+          "code": "ru",
+          "pct": 22,
+          "names": {
+            "ka": "რუსული",
+            "en": "Russian",
+            "ru": "русский",
+            "uk": "російська",
+            "az": "rus",
+            "tr": "Rusça",
+            "hy": "ռուսերեն"
+          }
+        },
+        {
+          "code": "en",
+          "pct": 18,
+          "names": {
+            "ka": "ინგლისური",
+            "en": "English",
+            "ru": "английский",
+            "uk": "англійська",
+            "az": "ingilis",
+            "tr": "İngilizce",
+            "hy": "անգլերեն"
+          }
+        },
+        {
+          "code": "tr",
+          "pct": 5,
+          "names": {
+            "ka": "თურქული",
+            "en": "Turkish",
+            "ru": "турецкий",
+            "uk": "турецька",
+            "az": "türk",
+            "tr": "Türkçe",
+            "hy": "թուրքերեն"
+          }
+        }
+      ]
+    },
+    "14": {
+      "users": 367,
+      "sessions": 536,
+      "views": 664,
+      "mobile": 62,
+      "countries": [
+        {
+          "code": "GE",
+          "pct": 50,
+          "names": {
+            "ka": "საქართველო",
+            "en": "Georgia",
+            "ru": "Грузия",
+            "uk": "Грузія",
+            "az": "Gürcüstan",
+            "tr": "Gürcistan",
+            "hy": "Վրաստան"
+          }
+        },
+        {
+          "code": "RU",
+          "pct": 12,
+          "names": {
+            "ka": "რუსეთი",
+            "en": "Russia",
+            "ru": "Россия",
+            "uk": "Росія",
+            "az": "Rusiya",
+            "tr": "Rusya",
+            "hy": "Ռուսաստան"
+          }
+        },
+        {
+          "code": "US",
+          "pct": 10,
+          "names": {
+            "ka": "ამერიკის შეერთებული შტატები",
+            "en": "United States",
+            "ru": "Соединенные Штаты",
+            "uk": "Сполучені Штати",
+            "az": "Amerika Birləşmiş Ştatları",
+            "tr": "Amerika Birleşik Devletleri",
+            "hy": "Միացյալ Նահանգներ"
+          }
+        }
+      ],
+      "search": {
+        "pct": 74,
+        "engines": [
+          {
+            "name": "Yandex",
+            "pct": 40
+          },
+          {
+            "name": "Google",
+            "pct": 17
+          },
+          {
+            "name": "Yahoo",
+            "pct": 10
+          }
+        ]
+      },
+      "langs": [
+        {
+          "code": "ka",
+          "pct": 45,
+          "names": {
+            "ka": "ქართული",
+            "en": "Georgian",
+            "ru": "грузинский",
+            "uk": "грузинська",
+            "az": "gürcü",
+            "tr": "Gürcüce",
+            "hy": "վրացերեն"
+          }
+        },
+        {
+          "code": "ru",
+          "pct": 30,
+          "names": {
+            "ka": "რუსული",
+            "en": "Russian",
+            "ru": "русский",
+            "uk": "російська",
+            "az": "rus",
+            "tr": "Rusça",
+            "hy": "ռուսերեն"
+          }
+        },
+        {
+          "code": "en",
+          "pct": 21,
+          "names": {
+            "ka": "ინგლისური",
+            "en": "English",
+            "ru": "английский",
+            "uk": "англійська",
+            "az": "ingilis",
+            "tr": "İngilizce",
+            "hy": "անգլերեն"
+          }
+        },
+        {
+          "code": "tr",
+          "pct": 3,
+          "names": {
+            "ka": "თურქული",
+            "en": "Turkish",
+            "ru": "турецкий",
+            "uk": "турецька",
+            "az": "türk",
+            "tr": "Türkçe",
+            "hy": "թուրքերեն"
+          }
+        }
+      ]
+    },
+    "30": {
+      "users": 844,
+      "sessions": 1223,
+      "views": 1472,
+      "mobile": 53,
+      "countries": [
+        {
+          "code": "GE",
+          "pct": 47,
+          "names": {
+            "ka": "საქართველო",
+            "en": "Georgia",
+            "ru": "Грузия",
+            "uk": "Грузія",
+            "az": "Gürcüstan",
+            "tr": "Gürcistan",
+            "hy": "Վրաստան"
+          }
+        },
+        {
+          "code": "RU",
+          "pct": 10,
+          "names": {
+            "ka": "რუსეთი",
+            "en": "Russia",
+            "ru": "Россия",
+            "uk": "Росія",
+            "az": "Rusiya",
+            "tr": "Rusya",
+            "hy": "Ռուսաստան"
+          }
+        },
+        {
+          "code": "US",
+          "pct": 9,
+          "names": {
+            "ka": "ამერიკის შეერთებული შტატები",
+            "en": "United States",
+            "ru": "Соединенные Штаты",
+            "uk": "Сполучені Штати",
+            "az": "Amerika Birləşmiş Ştatları",
+            "tr": "Amerika Birleşik Devletleri",
+            "hy": "Միացյալ Նահանգներ"
+          }
+        }
+      ],
+      "search": {
+        "pct": 70,
+        "engines": [
+          {
+            "name": "Yandex",
+            "pct": 40
+          },
+          {
+            "name": "Google",
+            "pct": 11
+          },
+          {
+            "name": "Yahoo",
+            "pct": 9
+          }
+        ]
+      },
+      "langs": [
+        {
+          "code": "ka",
+          "pct": 42,
+          "names": {
+            "ka": "ქართული",
+            "en": "Georgian",
+            "ru": "грузинский",
+            "uk": "грузинська",
+            "az": "gürcü",
+            "tr": "Gürcüce",
+            "hy": "վրացերեն"
+          }
+        },
+        {
+          "code": "ru",
+          "pct": 29,
+          "names": {
+            "ka": "რუსული",
+            "en": "Russian",
+            "ru": "русский",
+            "uk": "російська",
+            "az": "rus",
+            "tr": "Rusça",
+            "hy": "ռուսերեն"
+          }
+        },
+        {
+          "code": "en",
+          "pct": 27,
+          "names": {
+            "ka": "ინგლისური",
+            "en": "English",
+            "ru": "английский",
+            "uk": "англійська",
+            "az": "ingilis",
+            "tr": "İngilizce",
+            "hy": "անգլերեն"
+          }
+        },
+        {
+          "code": "tr",
+          "pct": 2,
+          "names": {
+            "ka": "თურქული",
+            "en": "Turkish",
+            "ru": "турецкий",
+            "uk": "турецька",
+            "az": "türk",
+            "tr": "Türkçe",
+            "hy": "թուրքերեն"
+          }
+        }
+      ]
+    }
+  }
+}

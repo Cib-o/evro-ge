@@ -114,6 +114,15 @@ export default {
       if (chart) rewriter = rewriter.on("[data-chart]", new ChartHandler(chart, 4));
     }
 
+    // ფუტერის „საიტის აუდიტორია“ (GA4, ბოლო 30 დღე) — სარეკლამოებისთვის.
+    const stats = await loadStats(env);
+    if (stats) {
+      const lang = langFromPath(url.pathname);
+      rewriter = rewriter
+        .on("head", new AppendHandler(STATS_CSS))
+        .on("footer.foot .contact", new AfterHandler(statsHtml(stats, lang)));
+    }
+
     const out = rewriter.transform(res);
 
     // HTML მცირე ხნით იქეშება ედჯზე (სისწრაფისთვის), მაგრამ სწრაფად ნახლდება:
@@ -439,5 +448,90 @@ class TailScriptHandler {
   }
 }
 
+// ── ფუტერი: საიტის აუდიტორია ─────────────────────────────────────────────────
+// public/data/stats.json-ს ყოველდღე წერს scripts/fetch-stats.mjs (GA4, GitHub Action).
+// ედჯზე ჩაისმება და არა build-time-ზე: რიცხვი ყოველდღე იცვლება, 721 გვერდი კი არა.
+// სერვერზე დარენდერებული — ციფრებს საძიებოებიც და სარეკლამოებიც JS-ის გარეშე ხედავენ.
+// პერიოდის გადართვა — CSS-ით (radio + label), JS-ის გარეშე. ნაგულისხმევი: 30 დღე.
+// "1 დღე" = ბოლო სრული დღე (GA4 დღევანდელს ჯერ არ ამთავრებს), იხ. fetch-stats.mjs.
+const STATS_PERIODS = ["1", "7", "14", "30"];
+const STATS_DEFAULT = "30";
+const STATS_L = {
+  ka: { h: "საიტის აუდიტორია", p: (n) => `${n} დღე`, users: "ვიზიტორი", sessions: "ვიზიტი", views: "გვერდის ნახვა", mobile: "მობილურიდან", search: "ძიებიდან", langs: "ენები", src: "წყარო: Google Analytics · განახლდა" },
+  en: { h: "Site audience", p: (n) => `${n} ${n === "1" ? "day" : "days"}`, users: "visitors", sessions: "visits", views: "page views", mobile: "on mobile", search: "from search", langs: "Languages", src: "Source: Google Analytics · updated" },
+  ru: { h: "Аудитория сайта", p: (n) => `${n} ${n === "1" ? "день" : "дней"}`, users: "посетителей", sessions: "визитов", views: "просмотров страниц", mobile: "с мобильных", search: "из поиска", langs: "Языки", src: "Источник: Google Analytics · обновлено" },
+  uk: { h: "Аудиторія сайту", p: (n) => `${n} ${n === "1" ? "день" : "днів"}`, users: "відвідувачів", sessions: "візитів", views: "переглядів сторінок", mobile: "з мобільних", search: "з пошуку", langs: "Мови", src: "Джерело: Google Analytics · оновлено" },
+  az: { h: "Saytın auditoriyası", p: (n) => `${n} gün`, users: "ziyarətçi", sessions: "ziyarət", views: "səhifə baxışı", mobile: "mobildən", search: "axtarışdan", langs: "Dillər", src: "Mənbə: Google Analytics · yeniləndi" },
+  tr: { h: "Site kitlesi", p: (n) => `${n} gün`, users: "ziyaretçi", sessions: "ziyaret", views: "sayfa görüntüleme", mobile: "mobilden", search: "aramadan", langs: "Diller", src: "Kaynak: Google Analytics · güncellendi" },
+  hy: { h: "Կայքի լսարան", p: (n) => `${n} օր`, users: "այցելու", sessions: "այց", views: "էջի դիտում", mobile: "բջջայինից", search: "որոնումից", langs: "Լեզուներ", src: "Աղբյուր՝ Google Analytics · թարմացվել է" },
+};
+const STATS_CSS =
+  "<style>.foot .stats{margin-top:14px;font-size:13px;line-height:1.65}" +
+  ".foot .stats-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:6px}" +
+  ".foot .stats-h{font-weight:700}" +
+  ".foot .stp{position:absolute;opacity:0;pointer-events:none}" +
+  ".foot .stats-tabs{display:inline-flex;gap:2px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px}" +
+  ".foot .stats-tabs label{border-radius:7px;padding:3px 9px;font-size:12.5px;font-weight:600;color:var(--muted);cursor:pointer}" +
+  ".foot .stats-p{display:none}.foot .stats b{font-weight:700}" +
+  STATS_PERIODS.map((n) => `#stp${n}:checked~.stats-top label[for=stp${n}]{background:var(--euro);color:#fff}#stp${n}:checked~.stats-p${n}{display:block}`).join("") +
+  ".foot .stp:focus-visible~.stats-top .stats-tabs{outline:2px solid var(--euro);outline-offset:2px}" +
+  ".foot .stats-src{opacity:.7;font-size:12px;margin-top:2px}</style>";
+
+async function loadStats(env) {
+  try {
+    const res = await env.ASSETS.fetch(new Request("https://evro.ge/data/stats.json"));
+    if (!res.ok) return null;
+    const s = await res.json();
+    return s && s.periods && s.periods[STATS_DEFAULT] && s.periods[STATS_DEFAULT].users > 0 ? s : null;
+  } catch (e) {
+    return null; // სტატისტიკა არასავალდებულოა — გვერდი მის გარეშეც სრულია
+  }
+}
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+
+function statsHtml(s, lang) {
+  const L = STATS_L[lang] || STATS_L.ka;
+  const periods = STATS_PERIODS.filter((n) => s.periods[n] && s.periods[n].users > 0);
+  const [y, m, d] = String(s.updated).split("-");
+  return (
+    `<div class="stats">` +
+    periods.map((n) => `<input type="radio" name="stp" id="stp${n}" class="stp"${n === STATS_DEFAULT ? " checked" : ""}>`).join("") +
+    `<div class="stats-top"><span class="stats-h">${L.h}</span><span class="stats-tabs">` +
+    periods.map((n) => `<label for="stp${n}">${L.p(n)}</label>`).join("") +
+    `</span></div>` +
+    periods.map((n) => `<div class="stats-p stats-p${n}">${statsRows(s.periods[n], lang, L)}</div>`).join("") +
+    `<div class="stats-src">${L.src} ${d}.${m}.${y}</div></div>`
+  );
+}
+
+function statsRows(s, lang, L) {
+  const nm = (x) => esc((x.names && (x.names[lang] || x.names.en)) || x.code);
+  const rows = [
+    `<b>${fmtNum(s.users, 0)}</b> ${L.users} · <b>${fmtNum(s.sessions, 0)}</b> ${L.sessions} · <b>${fmtNum(s.views, 0)}</b> ${L.views}`,
+  ];
+  const r2 = [`${s.mobile}% ${L.mobile}`];
+  if (s.countries && s.countries.length) r2.push(s.countries.map((c) => `${nm(c)} ${c.pct}%`).join(", "));
+  rows.push(r2.join(" · "));
+  const r3 = [];
+  if (s.search && s.search.pct) {
+    const eng = (s.search.engines || []).map((e) => `${esc(e.name)} ${e.pct}%`).join(", ");
+    r3.push(`${s.search.pct}% ${L.search}${eng ? ` (${eng})` : ""}`);
+  }
+  if (s.langs && s.langs.length) r3.push(`${L.langs}: ${s.langs.map((l) => `${nm(l)} ${l.pct}%`).join(", ")}`);
+  if (r3.length) rows.push(r3.join(" · "));
+  return rows.map((r) => `<div>${r}</div>`).join("");
+}
+
+class AppendHandler {
+  constructor(html) { this.html = html; }
+  element(el) { el.append(this.html, { html: true }); }
+}
+
+class AfterHandler {
+  constructor(html) { this.html = html; }
+  element(el) { el.after(this.html, { html: true }); }
+}
+
 // ტესტირებისთვის ხელმისაწვდომი (Worker-ისთვის default export-ს იყენებს).
-export { evalSSR, fmtNum, computeRates, langFromPath, pickAcceptLang, maybeRedirect, submitIndexNow };
+export { evalSSR, fmtNum, computeRates, langFromPath, pickAcceptLang, maybeRedirect, submitIndexNow, statsHtml };
