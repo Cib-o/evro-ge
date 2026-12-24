@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "periods": {
     "1": {
-      "users": 23,
-      "sessions": 34,
-      "views": 43,
-      "mobile": 61,
+      "users": 41,
+      "sessions": 53,
+      "views": 61,
+      "mobile": 63,
       "countries": [
         {
           "code": "GE",
-          "pct": 57,
+          "pct": 71,
           "names": {
             "ka": "საქართველო",
             "en": "Georgia",
@@ -22,7 +22,7 @@
         },
         {
           "code": "US",
-          "pct": 17,
+          "pct": 7,
           "names": {
             "ka": "ამერიკის შეერთებული შტატები",
             "en": "United States",
@@ -34,40 +34,40 @@
           }
         },
         {
-          "code": "RU",
-          "pct": 9,
+          "code": "FR",
+          "pct": 5,
           "names": {
-            "ka": "რუსეთი",
-            "en": "Russia",
-            "ru": "Россия",
-            "uk": "Росія",
-            "az": "Rusiya",
-            "tr": "Rusya",
-            "hy": "Ռուսաստան"
+            "ka": "საფრანგეთი",
+            "en": "France",
+            "ru": "Франция",
+            "uk": "Франція",
+            "az": "Fransa",
+            "tr": "Fransa",
+            "hy": "Ֆրանսիա"
           }
         }
       ],
       "search": {
-        "pct": 65,
+        "pct": 81,
         "engines": [
           {
             "name": "Yandex",
-            "pct": 35
+            "pct": 45
           },
           {
             "name": "Google",
-            "pct": 12
+            "pct": 17
           },
           {
             "name": "Yahoo",
-            "pct": 9
+            "pct": 11
           }
         ]
       },
       "langs": [
         {
           "code": "ka",
-          "pct": 63,
+          "pct": 57,
           "names": {
             "ka": "ქართული",
             "en": "Georgian",
@@ -79,21 +79,8 @@
           }
         },
         {
-          "code": "en",
-          "pct": 21,
-          "names": {
-            "ka": "ინგლისური",
-            "en": "English",
-            "ru": "английский",
-            "uk": "англійська",
-            "az": "ingilis",
-            "tr": "İngilizce",
-            "hy": "անգլերեն"
-          }
-        },
-        {
           "code": "ru",
-          "pct": 12,
+          "pct": 23,
           "names": {
             "ka": "რუსული",
             "en": "Russian",
@@ -105,8 +92,21 @@
           }
         },
         {
+          "code": "en",
+          "pct": 18,
+          "names": {
+            "ka": "ინგლისური",
+            "en": "English",
+            "ru": "английский",
+            "uk": "англійська",
+            "az": "ingilis",
+            "tr": "İngilizce",
+            "hy": "անգլերեն"
+          }
+        },
+        {
           "code": "tr",
-          "pct": 5,
+          "pct": 2,
           "names": {
             "ka": "თურქული",
             "en": "Turkish",
@@ -120,10 +120,10 @@
       ]
     },
     "7": {
-      "users": 150,
-      "sessions": 240,
-      "views": 291,
-      "mobile": 63,
+      "users": 157,
+      "sessions": 250,
+      "views": 303,
+      "mobile": 62,
       "countries": [
         {
           "code": "GE",
@@ -140,7 +140,7 @@
         },
         {
           "code": "US",
-          "pct": 9,
+          "pct": 10,
           "names": {
             "ka": "ამერიკის შეერთებული შტატები",
             "en": "United States",
@@ -153,7 +153,7 @@
         },
         {
           "code": "RU",
-          "pct": 9,
+          "pct": 8,
           "names": {
             "ka": "რუსეთი",
             "en": "Russia",
@@ -170,14 +170,14 @@
         "engines": [
           {
             "name": "Yandex",
-            "pct": 38
-          },
-          {
-            "name": "Google",
-            "pct": 16
+            "pct": 41
           },
           {
             "name": "Yahoo",
+            "pct": 13
+          },
+          {
+            "name": "Google",
             "pct": 13
           }
         ]
@@ -185,7 +185,7 @@
       "langs": [
         {
           "code": "ka",
-          "pct": 55,
+          "pct": 57,
           "names": {
             "ka": "ქართული",
             "en": "Georgian",
@@ -224,7 +224,7 @@
         },
         {
           "code": "tr",
-          "pct": 5,
+          "pct": 2,
           "names": {
             "ka": "თურქული",
             "en": "Turkish",
@@ -238,14 +238,14 @@
       ]
     },
     "14": {
-      "users": 367,
-      "sessions": 536,
-      "views": 664,
-      "mobile": 62,
+      "users": 351,
+      "sessions": 530,
+      "views": 658,
+      "mobile": 63,
       "countries": [
         {
           "code": "GE",
-          "pct": 50,
+          "pct": 53,
           "names": {
             "ka": "საქართველო",
             "en": "Georgia",
@@ -254,19 +254,6 @@
             "az": "Gürcüstan",
             "tr": "Gürcistan",
             "hy": "Վրաստան"
-          }
-        },
-        {
-          "code": "RU",
-          "pct": 12,
-          "names": {
-            "ka": "რუსეთი",
-            "en": "Russia",
-            "ru": "Россия",
-            "uk": "Росія",
-            "az": "Rusiya",
-            "tr": "Rusya",
-            "hy": "Ռուսաստան"
           }
         },
         {
@@ -281,10 +268,23 @@
             "tr": "Amerika Birleşik Devletleri",
             "hy": "Միացյալ Նահանգներ"
           }
+        },
+        {
+          "code": "RU",
+          "pct": 9,
+          "names": {
+            "ka": "რუსეთი",
+            "en": "Russia",
+            "ru": "Россия",
+            "uk": "Росія",
+            "az": "Rusiya",
+            "tr": "Rusya",
+            "hy": "Ռուսաստան"
+          }
         }
       ],
       "search": {
-        "pct": 74,
+        "pct": 76,
         "engines": [
           {
             "name": "Yandex",
@@ -296,14 +296,14 @@
           },
           {
             "name": "Yahoo",
-            "pct": 10
+            "pct": 11
           }
         ]
       },
       "langs": [
         {
           "code": "ka",
-          "pct": 45,
+          "pct": 48,
           "names": {
             "ka": "ქართული",
             "en": "Georgian",
@@ -316,7 +316,7 @@
         },
         {
           "code": "ru",
-          "pct": 30,
+          "pct": 28,
           "names": {
             "ka": "რუსული",
             "en": "Russian",
@@ -329,7 +329,7 @@
         },
         {
           "code": "en",
-          "pct": 21,
+          "pct": 19,
           "names": {
             "ka": "ინგლისური",
             "en": "English",
@@ -342,7 +342,7 @@
         },
         {
           "code": "tr",
-          "pct": 3,
+          "pct": 4,
           "names": {
             "ka": "თურქული",
             "en": "Turkish",
@@ -356,9 +356,9 @@
       ]
     },
     "30": {
-      "users": 844,
-      "sessions": 1223,
-      "views": 1472,
+      "users": 860,
+      "sessions": 1244,
+      "views": 1501,
       "mobile": 53,
       "countries": [
         {
@@ -376,7 +376,7 @@
         },
         {
           "code": "RU",
-          "pct": 10,
+          "pct": 9,
           "names": {
             "ka": "რუსეთი",
             "en": "Russia",
@@ -410,7 +410,7 @@
           },
           {
             "name": "Google",
-            "pct": 11
+            "pct": 12
           },
           {
             "name": "Yahoo",
@@ -434,7 +434,7 @@
         },
         {
           "code": "ru",
-          "pct": 29,
+          "pct": 28,
           "names": {
             "ka": "რუსული",
             "en": "Russian",
