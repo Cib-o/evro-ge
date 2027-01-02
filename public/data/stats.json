@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "periods": {
     "1": {
-      "users": 29,
-      "sessions": 37,
-      "views": 37,
-      "mobile": 55,
+      "users": 34,
+      "sessions": 43,
+      "views": 48,
+      "mobile": 53,
       "countries": [
         {
           "code": "GE",
-          "pct": 45,
+          "pct": 24,
           "names": {
             "ka": "საქართველო",
             "en": "Georgia",
@@ -21,21 +21,21 @@
           }
         },
         {
-          "code": "GB",
-          "pct": 14,
+          "code": "IT",
+          "pct": 18,
           "names": {
-            "ka": "გაერთიანებული სამეფო",
-            "en": "United Kingdom",
-            "ru": "Великобритания",
-            "uk": "Велика Британія",
-            "az": "Birləşmiş Krallıq",
-            "tr": "Birleşik Krallık",
-            "hy": "Միացյալ Թագավորություն"
+            "ka": "იტალია",
+            "en": "Italy",
+            "ru": "Италия",
+            "uk": "Італія",
+            "az": "İtaliya",
+            "tr": "İtalya",
+            "hy": "Իտալիա"
           }
         },
         {
           "code": "US",
-          "pct": 14,
+          "pct": 18,
           "names": {
             "ka": "ამერიკის შეერთებული შტატები",
             "en": "United States",
@@ -48,26 +48,26 @@
         }
       ],
       "search": {
-        "pct": 57,
+        "pct": 40,
         "engines": [
           {
-            "name": "Yandex",
-            "pct": 35
-          },
-          {
             "name": "Google",
-            "pct": 14
+            "pct": 21
           },
           {
-            "name": "Bing",
-            "pct": 3
+            "name": "Yandex",
+            "pct": 12
+          },
+          {
+            "name": "Yahoo",
+            "pct": 7
           }
         ]
       },
       "langs": [
         {
           "code": "en",
-          "pct": 41,
+          "pct": 46,
           "names": {
             "ka": "ინგლისური",
             "en": "English",
@@ -80,7 +80,7 @@
         },
         {
           "code": "ka",
-          "pct": 38,
+          "pct": 35,
           "names": {
             "ka": "ქართული",
             "en": "Georgian",
@@ -93,7 +93,7 @@
         },
         {
           "code": "ru",
-          "pct": 11,
+          "pct": 15,
           "names": {
             "ka": "რუსული",
             "en": "Russian",
@@ -105,29 +105,29 @@
           }
         },
         {
-          "code": "az",
-          "pct": 5,
+          "code": "tr",
+          "pct": 4,
           "names": {
-            "ka": "აზერბაიჯანული",
-            "en": "Azerbaijani",
-            "ru": "азербайджанский",
-            "uk": "азербайджанська",
-            "az": "azərbaycan",
-            "tr": "Azerbaycan dili",
-            "hy": "ադրբեջաներեն"
+            "ka": "თურქული",
+            "en": "Turkish",
+            "ru": "турецкий",
+            "uk": "турецька",
+            "az": "türk",
+            "tr": "Türkçe",
+            "hy": "թուրքերեն"
           }
         }
       ]
     },
     "7": {
-      "users": 212,
-      "sessions": 288,
-      "views": 331,
-      "mobile": 55,
+      "users": 216,
+      "sessions": 295,
+      "views": 342,
+      "mobile": 53,
       "countries": [
         {
           "code": "GE",
-          "pct": 40,
+          "pct": 34,
           "names": {
             "ka": "საქართველო",
             "en": "Georgia",
@@ -140,7 +140,7 @@
         },
         {
           "code": "US",
-          "pct": 14,
+          "pct": 16,
           "names": {
             "ka": "ამერიკის შეერთებული შტატები",
             "en": "United States",
@@ -166,11 +166,11 @@
         }
       ],
       "search": {
-        "pct": 65,
+        "pct": 60,
         "engines": [
           {
             "name": "Yandex",
-            "pct": 42
+            "pct": 38
           },
           {
             "name": "Google",
@@ -178,14 +178,14 @@
           },
           {
             "name": "Yahoo",
-            "pct": 8
+            "pct": 7
           }
         ]
       },
       "langs": [
         {
           "code": "ka",
-          "pct": 39,
+          "pct": 35,
           "names": {
             "ka": "ქართული",
             "en": "Georgian",
@@ -197,21 +197,8 @@
           }
         },
         {
-          "code": "ru",
-          "pct": 32,
-          "names": {
-            "ka": "რუსული",
-            "en": "Russian",
-            "ru": "русский",
-            "uk": "російська",
-            "az": "rus",
-            "tr": "Rusça",
-            "hy": "ռուսերեն"
-          }
-        },
-        {
           "code": "en",
-          "pct": 27,
+          "pct": 31,
           "names": {
             "ka": "ინგლისური",
             "en": "English",
@@ -220,6 +207,19 @@
             "az": "ingilis",
             "tr": "İngilizce",
             "hy": "անգլերեն"
+          }
+        },
+        {
+          "code": "ru",
+          "pct": 31,
+          "names": {
+            "ka": "რუსული",
+            "en": "Russian",
+            "ru": "русский",
+            "uk": "російська",
+            "az": "rus",
+            "tr": "Rusça",
+            "hy": "ռուսերեն"
           }
         },
         {
@@ -238,14 +238,14 @@
       ]
     },
     "14": {
-      "users": 349,
-      "sessions": 539,
-      "views": 630,
-      "mobile": 57,
+      "users": 360,
+      "sessions": 549,
+      "views": 632,
+      "mobile": 56,
       "countries": [
         {
           "code": "GE",
-          "pct": 46,
+          "pct": 43,
           "names": {
             "ka": "საქართველო",
             "en": "Georgia",
@@ -258,7 +258,7 @@
         },
         {
           "code": "US",
-          "pct": 13,
+          "pct": 14,
           "names": {
             "ka": "ამერიკის შეერთებული შტატები",
             "en": "United States",
@@ -271,7 +271,7 @@
         },
         {
           "code": "RU",
-          "pct": 12,
+          "pct": 11,
           "names": {
             "ka": "რუსეთი",
             "en": "Russia",
@@ -284,11 +284,11 @@
         }
       ],
       "search": {
-        "pct": 71,
+        "pct": 68,
         "engines": [
           {
             "name": "Yandex",
-            "pct": 42
+            "pct": 40
           },
           {
             "name": "Google",
@@ -303,7 +303,7 @@
       "langs": [
         {
           "code": "ka",
-          "pct": 48,
+          "pct": 47,
           "names": {
             "ka": "ქართული",
             "en": "Georgian",
@@ -316,7 +316,7 @@
         },
         {
           "code": "ru",
-          "pct": 27,
+          "pct": 26,
           "names": {
             "ka": "რუსული",
             "en": "Russian",
@@ -329,7 +329,7 @@
         },
         {
           "code": "en",
-          "pct": 23,
+          "pct": 25,
           "names": {
             "ka": "ინგლისური",
             "en": "English",
@@ -356,9 +356,9 @@
       ]
     },
     "30": {
-      "users": 851,
-      "sessions": 1255,
-      "views": 1502,
+      "users": 838,
+      "sessions": 1241,
+      "views": 1490,
       "mobile": 54,
       "countries": [
         {
@@ -375,6 +375,19 @@
           }
         },
         {
+          "code": "US",
+          "pct": 12,
+          "names": {
+            "ka": "ამერიკის შეერთებული შტატები",
+            "en": "United States",
+            "ru": "Соединенные Штаты",
+            "uk": "Сполучені Штати",
+            "az": "Amerika Birləşmiş Ştatları",
+            "tr": "Amerika Birleşik Devletleri",
+            "hy": "Միացյալ Նահանգներ"
+          }
+        },
+        {
           "code": "RU",
           "pct": 11,
           "names": {
@@ -386,27 +399,14 @@
             "tr": "Rusya",
             "hy": "Ռուսաստան"
           }
-        },
-        {
-          "code": "US",
-          "pct": 11,
-          "names": {
-            "ka": "ამერიკის შეერთებული შტატები",
-            "en": "United States",
-            "ru": "Соединенные Штаты",
-            "uk": "Сполучені Штати",
-            "az": "Amerika Birləşmiş Ştatları",
-            "tr": "Amerika Birleşik Devletleri",
-            "hy": "Միացյալ Նահանգներ"
-          }
         }
       ],
       "search": {
-        "pct": 70,
+        "pct": 69,
         "engines": [
           {
             "name": "Yandex",
-            "pct": 41
+            "pct": 40
           },
           {
             "name": "Google",
